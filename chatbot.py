@@ -13,7 +13,7 @@ print("Firmenwissen-Assistent. Tippe 'exit' zum Beenden.")
 while True:
     question = input("Deine Frage: ")
 
-    if question == "exit":
+    if question.strip().lower() == "exit":
         break
 
     results = search(question, lines)
