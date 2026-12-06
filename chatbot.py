@@ -2,6 +2,10 @@ from document_loader import load_document
 from search import search
 
 text = load_document("documents/mitarbeiterhandbuch.txt")
+
+if text is None:
+    raise SystemExit
+
 lines = text.splitlines()
 
 print("Firmenwissen-Assistent. Tippe 'exit' zum Beenden.")
