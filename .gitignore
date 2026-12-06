@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Claude Code instructions (kept private)
+CLAUDE.md
+CLAUDE.local.md
